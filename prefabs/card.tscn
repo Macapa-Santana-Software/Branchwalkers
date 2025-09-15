@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://gcxem5fdbrvn"]
+
+[ext_resource type="Script" uid="uid://bi3pup3cd17nc" path="res://scripts/card.gd" id="1_8g2q7"]
+
+[node name="Card" type="Button"]
+custom_minimum_size = Vector2(220, 90)
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_8g2q7")
+
+[node name="Card" type="Button" parent="."]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
